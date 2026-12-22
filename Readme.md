@@ -121,6 +121,55 @@ Start the frontend:
 - Protected routes and middleware
 - Data visualization
 
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Login
+![Login](screenshots/login.png)
+
+### Registration
+![Registration](screenshots/register.png)
+
+### Application Form
+![Form](screenshots/form.png)
+
+
+## AI Development Experience — Code0
+
+During the development of this project, I used Code0
+as an AI-assisted development tool to improve
+productivity, understand technical concepts, debug
+issues, and improve code quality.
+
+I followed a step-by-step development approach,
+reviewing and testing the generated suggestions
+before integrating them into the application.
+
+### Specific Tasks Assisted by Code0
+
+1. **Project Architecture**
+   Planning the MERN project structure and organizing
+   frontend and backend components.
+
+2. **Backend API Development**
+   Assistance with REST APIs, MongoDB models,
+   controllers, and CRUD operations.
+
+3. **Authentication and Security**
+   Understanding JWT authentication, password hashing,
+   protected routes, and authorization middleware.
+
+4. **Frontend Development**
+   Assistance with React components, state management,
+   API integration, and dashboard functionality.
+
+5. **Debugging and Code Review**
+   Identifying errors, understanding their causes,
+   and improving code structure and maintainability.
+
 ## Author
 
 Harsh Jain
