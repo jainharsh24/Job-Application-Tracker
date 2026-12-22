@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer components {
+    .auth-page {
+        @apply min-h-screen bg-slate-100 flex items-center justify-center p-4;
+    }
+
+    .auth-card {
+        @apply bg-white w-full max-w-md rounded-2xl shadow-lg border border-slate-200 p-8;
+    }
+
+    .auth-input {
+        @apply w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-500;
+    }
+
+    .auth-button {
+        @apply w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-colors;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
